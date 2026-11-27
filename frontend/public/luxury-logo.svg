@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E6C200;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CBA135;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crown Top Star -->
+  <polygon points="250,30 260,60 290,60 265,80 275,110 250,90 225,110 235,80 210,60 240,60" fill="url(#goldGradient)" />
+
+  <!-- Crown -->
+  <path d="M 150 120 Q 150 100 170 100 L 200 150 L 250 80 L 300 150 L 330 100 Q 350 100 350 120 L 330 180 Q 330 200 310 200 L 190 200 Q 170 200 170 180 Z" fill="url(#goldGradient)" stroke="#9d7f2c" stroke-width="2"/>
+
+  <!-- Crown Details -->
+  <circle cx="180" cy="110" r="8" fill="url(#goldGradient)" stroke="#9d7f2c" stroke-width="1"/>
+  <circle cx="250" cy="95" r="10" fill="url(#goldGradient)" stroke="#9d7f2c" stroke-width="1"/>
+  <circle cx="320" cy="110" r="8" fill="url(#goldGradient)" stroke="#9d7f2c" stroke-width="1"/>
+
+  <!-- Shield -->
+  <path d="M 180 200 L 180 280 Q 180 320 250 340 Q 320 320 320 280 L 320 200 Z" fill="url(#goldGradient)" stroke="#9d7f2c" stroke-width="2"/>
+
+  <!-- Shield Border -->
+  <path d="M 185 205 L 185 280 Q 185 315 250 333 Q 315 315 315 280 L 315 205 Z" fill="none" stroke="#9d7f2c" stroke-width="1" opacity="0.5"/>
+
+  <!-- Letter L in Shield -->
+  <text x="250" y="310" font-size="100" font-weight="bold" fill="#9d7f2c" text-anchor="middle" font-family="Georgia, serif">L</text>
+
+  <!-- Left Decorative Flourish -->
+  <path d="M 100 240 Q 80 230 70 250 Q 60 270 80 280 Q 100 290 120 270" fill="none" stroke="url(#goldGradient)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 95 250 Q 75 240 65 260 Q 55 280 75 290" fill="none" stroke="url(#goldGradient)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Right Decorative Flourish -->
+  <path d="M 400 240 Q 420 230 430 250 Q 440 270 420 280 Q 400 290 380 270" fill="none" stroke="url(#goldGradient)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 405 250 Q 425 240 435 260 Q 445 280 425 290" fill="none" stroke="url(#goldGradient)" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Bottom Star Left -->
+  <polygon points="130,370 137,390 158,390 140,403 147,423 130,410 113,423 120,403 102,390 123,390" fill="url(#goldGradient)" opacity="0.8"/>
+
+  <!-- Bottom Star Right -->
+  <polygon points="370,370 377,390 398,390 380,403 387,423 370,410 353,423 360,403 342,390 363,390" fill="url(#goldGradient)" opacity="0.8"/>
+
+  <!-- LUXURY Text -->
+  <text x="250" y="440" font-size="50" font-weight="bold" fill="url(#goldGradient)" text-anchor="middle" font-family="Georgia, serif" letter-spacing="4">LUXURY</text>
+
+  <!-- HOTEL Text -->
+  <text x="250" y="475" font-size="28" fill="url(#goldGradient)" text-anchor="middle" font-family="Georgia, serif" letter-spacing="6">HOTEL</text>
+
+  <!-- Decorative Line -->
+  <line x1="140" y1="455" x2="360" y2="455" stroke="url(#goldGradient)" stroke-width="2"/>
+</svg>
